@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classroom Games · 课堂游戏 · Dustin Mattison</title>
+<meta name="description" content="Free 5-minute classroom games for English teachers. Edit the questions, play in the browser, works offline.">
+<meta property="og:title" content="Classroom Games · 课堂游戏">
+<meta property="og:description" content="Free 5-minute classroom games for English teachers.">
+<meta property="og:image" content="img/dont-wake-frodo.jpg">
+<style>
+  :root { --bg:#07170c; --panel:#0f2a17; --gold:#d9ad1a; --cream:#ffe9a8; --text:#f3ead2; --green:#bfe3a5; --muted:#9fc58a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(ellipse at top, #12361e 0%, var(--bg) 60%); color:var(--text); font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; min-height:100vh; }
+  header { text-align:center; padding:56px 20px 28px; }
+  h1 { margin:0; font-size: clamp(34px, 6vw, 56px); color:var(--cream); font-weight:normal; letter-spacing:.01em; }
+  .zh { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  header > .zh { color:var(--gold); font-size: clamp(22px, 3.5vw, 30px); margin-top:6px; font-weight:bold; }
+  header p .zh { font-size:15.5px; }
+  header p { color:var(--green); max-width:640px; margin:18px auto 0; line-height:1.6; font-size:17px; }
+  main { max-width:1060px; margin:0 auto; padding:10px 20px 40px; display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:26px; }
+  .card { background:var(--panel); border:2px solid var(--gold); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .card img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; image-rendering:pixelated; border-bottom:2px solid var(--gold); }
+  .card .body { padding:18px 20px 20px; display:flex; flex-direction:column; gap:10px; flex:1; }
+  .card h2 { margin:0; font-size:24px; color:var(--cream); font-weight:normal; }
+  .card h2 .zh { display:block; font-size:17px; color:var(--gold); margin-top:4px; font-weight:bold; }
+  .card p { margin:0; line-height:1.55; font-size:15.5px; }
+  .card p.zh { color:var(--green); font-size:14.5px; }
+  .tags { color:var(--muted); font-size:13px; }
+  .btns { display:flex; gap:10px; margin-top:auto; padding-top:8px; flex-wrap:wrap; }
+  .btn { flex:1; text-align:center; text-decoration:none; padding:11px 12px; border-radius:8px; font-size:16px; border:1px solid var(--gold); color:var(--cream); background:#1d3b22; white-space:nowrap; }
+  .btn.play { background:var(--gold); color:#0b2414; font-weight:bold; }
+  .btn:hover { filter:brightness(1.12); }
+  .soon { border-style:dashed; opacity:.85; justify-content:center; align-items:center; text-align:center; padding:40px 24px; min-height:260px; }
+  .soon h2 { font-size:22px; }
+  .how { max-width:1060px; margin:0 auto; padding:0 20px 30px; }
+  .how div { background:#0b2012; border-radius:12px; padding:18px 22px; line-height:1.7; font-size:15px; }
+  .how b { color:var(--cream); }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:20px 20px 46px; line-height:1.7; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Classroom Games</h1>
+  <div class="zh">课堂五分钟热身游戏</div>
+  <p>Free 5-minute games for the start of a lesson. Write your own questions inside the game, play in the browser, and keep playing offline.<br><span class="zh">免费课堂热身小游戏：题目可以在游戏里直接修改，浏览器打开就能玩，下载后无网络也能用。</span></p>
+</header>
+
+<main>
+  <article class="card">
+    <img src="img/dont-wake-frodo.jpg" alt="Don't Wake Frodo: a sleeping chimpanzee on a jungle path and a room-noise meter">
+    <div class="body">
+      <h2>Don't Wake Frodo<span class="zh">别吵醒佛罗多</span></h2>
+      <p>The class answers in silence on mini whiteboards. Every right answer moves Jane past the sleeping chimpanzee, but the microphone is listening: if the room gets loud, Frodo wakes up.</p>
+      <p class="zh">全班在小白板上安静答题，答对一题珍就往前走几步；电脑麦克风在"听"，教室太吵佛罗多就会醒。</p>
+      <div class="tags">Any subject · whole class · needs a microphone · 任何科目 · 全班 · 需要麦克风</div>
+      <div class="btns">
+        <a class="btn play" href="dont-wake-frodo/">▶ Play · 开始</a>
+        <a class="btn" href="dont-wake-frodo/index.html" download="Dont-Wake-Frodo.html">⬇ Download · 下载</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card soon">
+    <h2>More games coming<span class="zh">更多游戏即将上线</span></h2>
+    <p style="margin-top:10px">The Last Light, Job or Course?, and more.</p>
+  </article>
+</main>
+
+<section class="how"><div>
+  <b>How to use · 使用方法</b><br>
+  Open a game on a computer in Chrome or Edge and allow the microphone when asked. Press <b>E</b> (or ✎ Edit questions) to write your own questions; they are saved in that browser. To use a game without internet, click Download and open the file.<br>
+  <span class="zh">请在电脑上用 Chrome 或 Edge 打开，并允许使用麦克风。按 <b>E</b>（或点 ✎ Edit questions）修改题目，题目会保存在这个浏览器里。想离线使用，点"下载"后直接打开文件即可。</span>
+</div></section>
+
+<footer>
+  Made by an English teacher in China, with the help of AI.<br>
+  <span class="zh">一位在中国教英语的老师，借助 AI 制作。</span>
+</footer>
+</body>
+</html>
